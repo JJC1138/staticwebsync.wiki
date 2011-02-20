@@ -6,7 +6,7 @@ staticwebsync is a command-line tool for automating the fiddly aspects of hostin
 
 Run the tool like this:
 
-`$ sws --access-key-id YOURACCESSKEY --secret-access-key YOURSECRETACCESSKEY www.example.com mylocalfolder`
+`$ sws --access-key-id YOURACCESSKEY --secret-access-key YOURSECRETACCESSKEY www.example.com yourlocalfolder`
 
 and then look at the end of the output for a message telling you how to set up your CNAME DNS entry for the site.
 
@@ -22,7 +22,7 @@ Obviously a static web site can be hosted with squillions of different hosting c
 ### Why would I want to use staticwebsync to set it up?
 Configuring S3 and CloudFront for web site hosting requires a number of steps that have to be done manually when using other tools, and synchronizing your files also requires effort to get right. The goal of staticwebsync is that you should be use it without having to know anything about the details of how S3 and CloudFront work. You simply use a command like:
 
-`$ sws www.example.com mylocalfolder`
+`$ sws www.example.com yourlocalfolder`
 
 and that will sync the contents of mylocalfolder to S3 and CloudFront, automating all of the following:
 
