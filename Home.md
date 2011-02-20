@@ -2,6 +2,14 @@
 
 staticwebsync is a command-line tool for automating the fiddly aspects of hosting your static web site on Amazon S3 or CloudFront.
 
+### Quick start
+
+Run the tool like this:
+
+`$ sws --access-key-id YOURACCESSKEY --secret-access-key YOURSECRETACCESSKEY www.example.com mylocalfolder`
+
+and then look at the end of the output for a message telling you how to set up your CNAME DNS entry for the site.
+
 ### Why would I want to host my web site on S3/CloudFront?
 
 Obviously a static web site can be hosted with squillions of different hosting companies using shared or dedicated servers, but S3 and CloudFront have some distinct advantages:
