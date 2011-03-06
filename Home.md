@@ -1,6 +1,8 @@
 # staticwebsync
 
-staticwebsync is a command-line tool for automating the fiddly aspects of hosting your static web site on Amazon S3 or CloudFront.
+staticwebsync is a command-line tool for automating the fiddly aspects of hosting your static web site on Amazon S3 or CloudFront. It automates the process of configuring the services for hosting web sites, and synchronizes the contents of a local folder to the site.
+
+**WARNING**: The sync is a one-way sync so if an S3 bucket with the host name of the site already exists then any files it contains that do not have a corresponding local file will be DELETED from the bucket.
 
 ### Quick start
 
