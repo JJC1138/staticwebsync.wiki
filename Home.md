@@ -2,7 +2,7 @@
 
 staticwebsync is a command-line tool for automating the fiddly aspects of hosting your static web site on Amazon S3 or CloudFront. It automates the process of configuring the services for hosting web sites, and synchronizes the contents of a local folder to the site.
 
-**WARNING**: The sync is a one-way sync so if an S3 bucket with the host name of the site already exists then any files it contains that do not have a corresponding local file will be DELETED from the bucket.
+**WARNING**: The sync is a one-way sync so if you have an S3 bucket with the host name of the site already then any files it contains that do not have a corresponding local file will be DELETED from the bucket (if that doesn't mean anything to you and you've not used S3 before then you don't need to worry about it).
 
 ### Quick start
 
@@ -13,8 +13,6 @@ To configure the services and sync your site for the first time run the tool lik
 `$ sws --access-key-id YOURACCESSKEY --secret-access-key YOURSECRETACCESSKEY www.example.com yourlocalfolder`
 
 and then look at the end of the output for a message telling you how to set up your CNAME DNS entry for the site.
-
-**WARNING**: This tool does a one-way sync so if an S3 bucket with the host name of the site already exists then any files it contains that do not have a corresponding local file will be DELETED from the bucket.
 
 For information about other options run the tool with the `--help` argument.
 
