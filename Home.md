@@ -4,11 +4,17 @@ staticwebsync is a command-line tool for automating the fiddly aspects of hostin
 
 ### Quick start
 
-Run the tool like this:
+If you haven't already done so then sign up for Amazon's [S3](http://aws.amazon.com/s3/) and [CloudFront](http://aws.amazon.com/cloudfront/) services. Find your access keys in the [Security Credentials section of the Amazon Web Services site](https://aws-portal.amazon.com/gp/aws/developer/account/index.html?ie=UTF8&action=access-key#access_credentials).
+
+To configure the services and sync your site for the first time run the tool like this:
 
 `$ sws --access-key-id YOURACCESSKEY --secret-access-key YOURSECRETACCESSKEY www.example.com yourlocalfolder`
 
 and then look at the end of the output for a message telling you how to set up your CNAME DNS entry for the site.
+
+**WARNING**: This tool does a one-way sync so if an S3 bucket with the host name of the site already exists then any files it contains that do not have a corresponding local file will be DELETED from the bucket.
+
+For information about other options run the tool with the `--help` argument.
 
 ### Why would I want to host my web site on S3/CloudFront?
 
