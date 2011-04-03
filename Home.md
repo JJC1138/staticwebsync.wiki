@@ -2,7 +2,16 @@
 
 staticwebsync is a command-line tool for automating the fiddly aspects of hosting your static web site on Amazon S3 or CloudFront. It automates the process of configuring the services for hosting web sites, and synchronizes the contents of a local folder to the site.
 
-### Installation
+**Contents**
+
+* [Installation](#installation)
+* [Quick start](#quickstart)
+* [Why would I want to host my web site on S3/CloudFront?](#whys3cf)
+* [Why would I want to use staticwebsync to set it up?](#whysws)
+* [Why wouldn't I want to host my web site on S3/CloudFront?](#whynots3cf)
+* [How to use staticwebsync](#howto)
+
+### <a name="installation"></a>Installation
 
 **Windows**: Unpack the .zip file somewhere and put the .exe in your PATH if you want to. Strictly speaking, the "Microsoft.VC90.CRT" directory should be put in the same place as the .exe, but it's not necessary if the DLLs is contains are already installed on your system (which is likely, because they are included with many applications). The Windows version is tested on Windows 7 SP1 but should work on earlier versions too.
 
@@ -21,7 +30,7 @@ pip install git+https://github.com/boto/boto.git@cd76c7e6d8c751e890e0cd44b47642c
 pip install staticwebsync
 ```
 
-### Quick start
+### <a name="quickstart"></a>Quick start
 
 If you haven't already done so then sign up for Amazon's [S3](http://aws.amazon.com/s3/) and [CloudFront](http://aws.amazon.com/cloudfront/) services. Find your access keys in the [Security Credentials section of the Amazon Web Services site](https://aws-portal.amazon.com/gp/aws/developer/account/index.html?ie=UTF8&action=access-key#access_credentials).
 
@@ -33,7 +42,7 @@ and then look at the end of the output for a message telling you how to set up y
 
 For information about other options run the tool with the `--help` argument.
 
-### Why would I want to host my web site on S3/CloudFront?
+### <a name="whys3cf"></a>Why would I want to host my web site on S3/CloudFront?
 
 Obviously a static web site can be hosted with squillions of different hosting companies using shared or dedicated servers, but S3 and CloudFront have some distinct advantages:
 
@@ -42,7 +51,7 @@ Obviously a static web site can be hosted with squillions of different hosting c
 * **Pay-for-what-you-use pricing with no minimums** Web hosting companies often offer cheap-looking hosting deals with "unlimited" bandwidth and storage, but where "unlimited" is actually defined in the small print as something like "as much as you can use on one server with a small hard drive and network connection, without disrupting any of the other 5000 users that we've crammed on there with you." With S3/CloudFront you [pay by the gigabyte](http://aws.amazon.com/s3/#pricing) for only the storage and bandwidth that you actually use (and a small per-request fee).
 * **Reliability** Amazon S3 has a [99.9% uptime service level agreement](http://aws.amazon.com/s3-sla/).
 
-### Why would I want to use staticwebsync to set it up?
+### <a name="whysws"></a>Why would I want to use staticwebsync to set it up?
 Configuring S3 and CloudFront for web site hosting requires a number of steps that have to be done manually when using other tools, and synchronizing your files also requires effort to get right. The goal of staticwebsync is that you should be use it without having to know anything about the details of how S3 and CloudFront work. You simply use a command like:
 
 `$ sws www.example.com yourlocalfolder`
@@ -59,12 +68,12 @@ and that will sync the contents of mylocalfolder to S3 and CloudFront, automatin
 * deleting files in the bucket that no longer exist locally
 * sending CloudFront cache invalidation messages for any changed files so that they are updated in the CDN servers as soon as possible
 
-### Why wouldn't I want to host my web site on S3/CloudFront?
+### <a name="whynots3cf"></a>Why wouldn't I want to host my web site on S3/CloudFront?
 
 * As the name suggests, staticwebsync is only for _static_ sites, that is, sites that are just a bunch of ordinary HTML files (and images and Javascript etc.), so it doesn't work with anything that needs server-side scripting, such as PHP. That means that it can't be used out-of-the-box with blogging or CMS systems like Wordpress or Drupal.
 * <a name="cname"></a>The last step in configuring your staticwebsync site is to set up a CNAME DNS record to make your domain point to S3 or CloudFront. This is the only part of the configuration that staticwebsync can't do itself. Google has some good [instructions about setting up CNAMEs using various domain registrars](http://www.google.com/support/a/bin/answer.py?hl=en&answer=47283). Because a CNAME is required, you can't use S3 or CloudFront to host web sites at your "naked domain" address, that is, the domain without any "www." or other prefix, so if you have the domain "example.com" then you can put your web site at www.example.com, but not at example.com. You can often set up a redirect at your domain registrar/DNS service to redirect example.com to www.example.com, so it's not usually a serious problem, but some people (myself included) prefer aesthetically to see addresses in their browser without the "www.". Amazon now runs its own DNS service called Route 53, so theoretically they could add support for hosting S3/CloudFront web sites on naked domains, but they haven't announced any plans to do so yet ([let Amazon know](https://forums.aws.amazon.com/message.jspa?messageID=208614) if this is something you'd like!)
 * CloudFront and S3 don't support using HTTPS (SSL) transfers with your own domain at the moment, so you shouldn't use them for web sites with private data. The way staticwebsync configures things, if you use CloudFront then you can use HTTPS for accessing your site through the ".cloudfront.net" domain, but that is misleading because the data is still transferred from S3 to CloudFront using a regular unencrypted HTTP connection so it doesn't provide full security (for anyone interested: we have to use the http-only CloudFront origin policy because the S3 website endpoints don't currently support HTTPS).
 
-### How to use staticwebsync
+### <a name="howto"></a>How to use staticwebsync
 
 See the Quick Start example above, and use the `--help` option for information about more options.
