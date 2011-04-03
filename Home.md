@@ -18,7 +18,7 @@ staticwebsync is a command-line tool for automating the fiddly aspects of hostin
 
 **Mac**: Mount the .dmg file and copy the staticwebsync.app inside to /Applications or wherever you like. Run the tool at a terminal from inside the .app like this: `/Applications/staticwebsync.app/Contents/MacOS/staticwebsync` You might like to put a script to run the program in your PATH with something like:
 
-`sudo /bin/sh -c "echo /Applications/staticwebsync.app/Contents/MacOS/staticwebsync \"\$@\" >/usr/local/bin/sws; chmod 755 /usr/local/bin/sws"`
+`sudo /bin/sh -c "echo /Applications/staticwebsync.app/Contents/MacOS/staticwebsync \\\"\\\$@\\\" >/usr/local/bin/sws; chmod 755 /usr/local/bin/sws"`
 
 (I'm not very experienced with Mac OS, so advice about better packaging is very welcome.) The Mac version is tested on Mac OS X 10.6.7, but should work on 10.3 or later.
 
