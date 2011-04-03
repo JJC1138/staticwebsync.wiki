@@ -29,7 +29,7 @@ To configure the services and sync your site for the first time run the tool lik
 
 `$ sws --access-key-id YOURACCESSKEY --secret-access-key YOURSECRETACCESSKEY www.example.com yourlocalfolder`
 
-and then look at the end of the output for a message telling you how to set up your CNAME DNS entry for the site. Because of the requirement to use a CNAME, you can't use a "bare" domain like "example.com" without a prefix like "www." (see the [explanation about CNAMEs below](#cname))
+and then look at the end of the output for a message telling you how to set up your CNAME DNS entry for the site. Because of the requirement to use a CNAME, you can't use a "bare" domain like "example.com" without a prefix like "www." (see the [explanation about CNAMEs below](#cname).)
 
 For information about other options run the tool with the `--help` argument.
 
