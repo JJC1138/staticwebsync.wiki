@@ -21,7 +21,7 @@ staticwebsync is a command-line tool for automating the fiddly aspects of hostin
 
 (I'm not very experienced with Mac OS, so advice about better packaging is very welcome.) The Mac version is tested on Mac OS X 10.6.7, but should work on 10.3 or later.
 
-**From source (All OSes)**: staticwebsync is built using Python and uses the standard distutils/setuptools setup so it can be installed using [pip](http://www.pip-installer.org/en/latest/index.html), easy_install, or setup.py. At the time of writing it requires a pre-release version of boto so I recommend installing in a [virtualenv](http://pypi.python.org/pypi/virtualenv) to avoid messing up anything else you have installed that uses boto:
+**From source (All OSes)**: staticwebsync is built using Python (tested with 2.7.1) and uses the standard distutils/setuptools setup so it can be installed using [pip](http://www.pip-installer.org/en/latest/index.html), easy_install, or setup.py. At the time of writing it requires a pre-release version of boto so I recommend installing in a [virtualenv](http://pypi.python.org/pypi/virtualenv) to avoid messing up anything else you have installed that uses boto:
 
 ```sh
 virtualenv staticwebsyncenv
