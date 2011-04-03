@@ -26,7 +26,7 @@ staticwebsync is a command-line tool for automating the fiddly aspects of hostin
 
 ```sh
 virtualenv staticwebsyncenv
-staticwebsyncenv/bin/activate
+source staticwebsyncenv/bin/activate
 pip install git+https://github.com/boto/boto.git@cd76c7e6d8c751e890e0cd44b47642c9e5d6cd8a # This is the revision of boto that was used to build the binaries so it is the most well-tested.
 pip install staticwebsync
 ```
