@@ -10,6 +10,7 @@ staticwebsync is a command-line tool for automating the fiddly aspects of hostin
 * [Why would I want to use staticwebsync to set it up?](#whysws)
 * [Why wouldn't I want to host my web site on S3/CloudFront?](#whynots3cf)
 * [How to use staticwebsync](#howto)
+* [Contributing](#contributing)
 
 ### <a name="installation"></a>Installation
 
@@ -77,3 +78,7 @@ and that will sync the contents of mylocalfolder to S3 and CloudFront, automatin
 ### <a name="howto"></a>How to use staticwebsync
 
 See the Quick Start example above, and use the `--help` option for information about more options.
+
+### <a name="contributing"></a>Contributing
+
+Please post bug reports and feature requests in the [issues section on GitHub](https://github.com/staticwebsync/staticwebsync/issues), and patches (especially in the form of GitHub pull requests) are very welcome of course. I can be contacted at: staticwebsync at jjc1138 dot net
