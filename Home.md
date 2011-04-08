@@ -14,9 +14,9 @@ staticwebsync is a command-line tool for automating the fiddly aspects of hostin
 
 ### <a name="installation"></a>Installation
 
-**Windows**: Unpack the [.zip file](https://github.com/downloads/staticwebsync/staticwebsync/staticwebsync-1.0.0-win32.zip) somewhere and put the .exe in your PATH if you want to. Strictly speaking, the "Microsoft.VC90.CRT" directory should be put in the same place as the .exe, but it's not necessary if the DLLs is contains are already installed on your system (which is likely, because they are included with many applications). The Windows version is tested on Windows 7 SP1 but should work on earlier versions too.
+**Windows**: Unpack the [.zip file](https://github.com/downloads/staticwebsync/staticwebsync/staticwebsync-win32-1.0.0.zip) somewhere and put the .exe in your PATH if you want to. Strictly speaking, the "Microsoft.VC90.CRT" directory should be put in the same place as the .exe, but it's not necessary if the DLLs is contains are already installed on your system (which is likely, because they are included with many applications). The Windows version is tested on Windows 7 SP1 but should work on earlier versions too.
 
-**Mac**: Mount the [.dmg file](https://github.com/downloads/staticwebsync/staticwebsync/staticwebsync-1.0.0-macos.dmg) and copy the staticwebsync.app inside to /Applications or wherever you like. Run the tool at a terminal from inside the .app like this: `/Applications/staticwebsync.app/Contents/MacOS/staticwebsync` You might like to put a script to run the program in your PATH with something like:
+**Mac**: Mount the [.dmg file](https://github.com/downloads/staticwebsync/staticwebsync/staticwebsync-macos-1.0.0.dmg) and copy the staticwebsync.app inside to /Applications or wherever you like. Run the tool at a terminal from inside the .app like this: `/Applications/staticwebsync.app/Contents/MacOS/staticwebsync` You might like to put a script to run the program in your PATH with something like:
 
 `sudo /bin/sh -c "echo /Applications/staticwebsync.app/Contents/MacOS/staticwebsync \\\"\\\$@\\\" >/usr/local/bin/sws; chmod 755 /usr/local/bin/sws"`
 
