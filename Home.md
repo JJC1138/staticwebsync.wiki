@@ -32,7 +32,7 @@ staticwebsync/bin/pip install staticwebsync
 sudo ln -s staticwebsync/bin/sws /usr/local/bin/
 ```
 
-**Windows**: In a Command Prompt or PowerShell window run:
+**Windows**: In a Command Prompt window run:
 ```
 REM change to your home directory:
 cd %HOMEPATH%
