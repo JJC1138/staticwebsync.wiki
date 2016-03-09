@@ -32,7 +32,18 @@ staticwebsync/bin/pip install staticwebsync
 sudo ln -s staticwebsync/bin/sws /usr/local/bin/
 ```
 
-**Windows**: Unpack the [.zip file](https://github.com/downloads/staticwebsync/staticwebsync/staticwebsync-win32-1.0.0.zip) somewhere and put the .exe in your PATH if you want to. Strictly speaking, the "Microsoft.VC90.CRT" directory should be put in the same place as the .exe, but it's not necessary if the DLLs it contains are already installed on your system (which is likely, because they are included with many applications). The Windows version is tested on Windows 7 SP1 but should work on earlier versions too.
+**Windows**: In a Command Prompt or PowerShell window run:
+```
+REM change to your home directory:
+cd %HOMEPATH%
+REM set up a directory to install staticwebsync into by giving a new directory
+REM name to pyvenv:
+py -3 -m venv staticwebsync
+REM install staticwebsync and its dependencies:
+staticwebsync\Scripts\pip install staticwebsync
+REM (optional) put %HOMEPATH%\staticwebsync\Scripts in your PATH so that you can
+REM run it just by typing sws
+```
 
 ### <a name="quickstart"></a>Quick start
 
