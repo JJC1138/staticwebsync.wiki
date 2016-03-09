@@ -11,6 +11,7 @@ staticwebsync is a command-line tool for automating the fiddly aspects of hostin
 * [Why wouldn't I want to host my web site on S3/CloudFront?](#whynots3cf)
 * [How to use staticwebsync](#howto)
 * [Contributing](#contributing)
+* [Copyright and license](#copyright)
 
 ### <a name="installation"></a>Installation
 
@@ -99,3 +100,7 @@ See the Quick Start example above, and use the `--help` option for information a
 ### <a name="contributing"></a>Contributing
 
 Please post bug reports and feature requests in the [issues section on GitHub](https://github.com/staticwebsync/staticwebsync/issues), and patches (especially in the form of GitHub pull requests) are very welcome of course. I can be contacted at: staticwebsync at jjc1138 dot net
+
+### <a name="copyright"></a>Copyright
+
+staticwebsync is copyright © 2011-2016 Jon Colverson and licensed under the [MIT License](https://opensource.org/licenses/MIT)
