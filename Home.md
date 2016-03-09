@@ -47,13 +47,17 @@ REM run it just by typing sws
 
 ### <a name="quickstart"></a>Quick start
 
-If you haven't already done so then sign up for Amazon's [S3](http://aws.amazon.com/s3/) and [CloudFront](http://aws.amazon.com/cloudfront/) services. Find your access keys in the [Security Credentials section of the Amazon Web Services site](https://aws-portal.amazon.com/gp/aws/developer/account/index.html?ie=UTF8&action=access-key#access_credentials).
+If you haven't already done so then sign up for Amazon's [S3](http://aws.amazon.com/s3/) and [CloudFront](http://aws.amazon.com/cloudfront/) services.
+
+staticwebsync needs your Amazon Web Services credentials (your Access Key ID and Secret Access Key) to access your account. You can find them in the [Security Credentials section of the AWS site](https://console.aws.amazon.com/iam/home?#security_credential). You can either specify them on the command-line every time you run staticwebsync (`--access-key-id YOURACCESSKEY --secret-access-key YOURSECRETACCESSKEY`), or store them in a .aws/credentials file. The latter option is nice because that file is also used by other tools so you can just set them up once instead of setting them up for each tool you use. See the [AWS Command Line Interface documentation](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html) for info about setting up the credentials file.
 
 To configure the services and sync your site for the first time run the tool like this:
 
-`$ sws --access-key-id YOURACCESSKEY --secret-access-key YOURSECRETACCESSKEY www.example.com yourlocalfolder`
+```sh
+sws www.example.com yourlocalfolder
+```
 
-and then look at the end of the output for a message telling you how to set up your CNAME DNS entry for the site. Google has some good [instructions about setting up CNAMEs using various domain registrars](http://www.google.com/support/a/bin/answer.py?hl=en&answer=47283). Because of the requirement to use a CNAME, you can't use a "bare" domain like "example.com" (i.e. you have to use a prefix like "www." — see the [explanation about CNAMEs below](#cname).)
+and then look at the end of the output for a message telling you how to set up your DNS entry for the site. Google has some good [instructions about setting up CNAME DNS records using various domain registrars](https://support.google.com/a/topic/1615038). If your web site uses a "bare" domain like "example.com" without a "www." prefix then that only works if you're using Route 53 as your DNS host (see the [explanation about CNAMEs below](#cname)).
 
 For information about other options run the tool with the `--help` argument.
 
