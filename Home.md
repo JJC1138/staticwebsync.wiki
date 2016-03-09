@@ -23,7 +23,8 @@ First install Python from [python.org](https://www.python.org/downloads/) if you
 ```sh
 # change to your home directory:
 cd
-# set up a directory to install staticwebsync into by giving a new directory name to pyvenv:
+# set up a directory to install staticwebsync into by giving a new directory name
+# to pyvenv:
 pyvenv staticwebsync
 # install staticwebsync and its dependencies:
 staticwebsync/bin/pip install staticwebsync
