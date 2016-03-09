@@ -73,9 +73,9 @@ Hosting a site using S3 and CloudFront has some distinct advantages over traditi
 ### <a name="whysws"></a>Why would I want to use staticwebsync to set it up?
 Configuring S3 and CloudFront for web site hosting requires a number of steps that have to be done manually when using other tools, and synchronizing new/changed files also requires effort to get right. The goal of staticwebsync is that you should be use it without having to know anything about the details of how S3 and CloudFront work. You simply use a command like:
 
-`$ sws www.example.com yourlocalfolder`
+`sws www.example.com yourlocalfolder`
 
-and that will sync the contents of mylocalfolder to S3 and CloudFront, automating all of the following:
+and that will sync the contents of yourlocalfolder to S3 and CloudFront, automating all of the following:
 
 * creating a S3 bucket for the site if one doesn't already exist
 * configuring the security policy and website access properties of the bucket
