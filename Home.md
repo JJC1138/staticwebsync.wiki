@@ -29,7 +29,7 @@ pyvenv staticwebsync
 # install staticwebsync and its dependencies:
 staticwebsync/bin/pip install staticwebsync
 # (optional) put a link in your path so that you can run it just by typing sws:
-sudo ln -s staticwebsync/bin/sws /usr/local/bin/
+sudo ln -s `pwd`/staticwebsync/bin/sws /usr/local/bin/
 ```
 
 **Windows**: In a Command Prompt window run:
