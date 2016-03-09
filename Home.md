@@ -67,8 +67,8 @@ Hosting a site using S3 and CloudFront has some distinct advantages over traditi
 
 * **Scalability** S3 and CloudFront can support web sites of any size and popularity, so they can handle even severe spikes of traffic.
 * **Speed** CloudFront is a CDN (Content Delivery Network) that caches the contents of your site in numerous servers located all around the world, and users' incoming requests are automagically routed to a server near them so it's very fast.
-* **Pay-for-what-you-use pricing with no minimums** Web hosting companies often offer cheap hosting deals with "unlimited" bandwidth and storage, but where "unlimited" is actually defined in the small print as something like "as much as you can use on one server with a small hard drive and network connection". S3/CloudFront [charge by the gigabyte](http://aws.amazon.com/s3/#pricing) for the storage and bandwidth that you actually use.
-* **Reliability** Amazon S3 has a [99.9% uptime service level agreement](http://aws.amazon.com/s3-sla/).
+* **Pay-for-what-you-use pricing with no minimums** Web hosting companies often offer cheap hosting deals with "unlimited" bandwidth and storage, but where "unlimited" is actually defined in the small print as something like "as much as you can use on one server with a small hard drive and network connection". S3/CloudFront [charge by the gigabyte](http://aws.amazon.com/s3/pricing/) for the storage and bandwidth that you actually use.
+* **Reliability** Amazon S3 has a [99.9% uptime service level agreement](http://aws.amazon.com/s3/sla/).
 
 ### <a name="whysws"></a>Why would I want to use staticwebsync to set it up?
 Configuring S3 and CloudFront for web site hosting requires a number of steps that have to be done manually when using other tools, and synchronizing new/changed files also requires effort to get right. The goal of staticwebsync is that you should be use it without having to know anything about the details of how S3 and CloudFront work. You simply use a command like:
