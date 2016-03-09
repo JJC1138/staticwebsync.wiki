@@ -21,9 +21,12 @@ First install Python from [python.org](https://www.python.org/downloads/) if you
 **Mac / Linux**: In a terminal run:
 
 ```sh
-cd # changes to your home directory
-pyvenv staticwebsync # the name for a new directory where you'd like to install staticwebsync
-staticwebsync/bin/pip install staticwebsync # installs staticwebsync and its dependencies
+# change to your home directory:
+cd
+# set up a directory to install staticwebsync into by giving a new directory name to pyvenv:
+pyvenv staticwebsync
+# install staticwebsync and its dependencies:
+staticwebsync/bin/pip install staticwebsync
 # (optional) put a link in your path so that you can run it just by typing sws:
 sudo ln -s staticwebsync/bin/sws /usr/local/bin/
 ```
