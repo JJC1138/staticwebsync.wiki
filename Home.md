@@ -14,22 +14,21 @@ staticwebsync is a command-line tool for automating the fiddly aspects of hostin
 
 ### <a name="installation"></a>Installation
 
-**Windows**: Unpack the [.zip file](https://github.com/downloads/staticwebsync/staticwebsync/staticwebsync-win32-1.0.0.zip) somewhere and put the .exe in your PATH if you want to. Strictly speaking, the "Microsoft.VC90.CRT" directory should be put in the same place as the .exe, but it's not necessary if the DLLs it contains are already installed on your system (which is likely, because they are included with many applications). The Windows version is tested on Windows 7 SP1 but should work on earlier versions too.
+staticwebsync is built using Python and so it is installed using Python's package manager _pip_.
 
-**Mac**: Mount the [.dmg file](https://github.com/downloads/staticwebsync/staticwebsync/staticwebsync-macos-1.0.0.dmg) and copy the staticwebsync.app inside to /Applications or wherever you like. Run the tool at a terminal from inside the .app like this: `/Applications/staticwebsync.app/Contents/MacOS/staticwebsync` You might like to put a script to run the program in your PATH with something like:
+First install Python from [python.org](https://www.python.org/downloads/) if you don't have it already. staticwebsync needs at least version 3, and versions 3.4 and later include _pip_ which means you don't have to download it separately.
 
-`sudo /bin/sh -c "echo /Applications/staticwebsync.app/Contents/MacOS/staticwebsync \\\"\\\$@\\\" >/usr/local/bin/sws; chmod 755 /usr/local/bin/sws"`
-
-(I'm not very experienced with Mac OS, so advice about better packaging is very welcome.) The Mac version is tested on Mac OS X 10.6.7, but should work on 10.3 or later.
-
-**From source (All OSes)**: staticwebsync is built using Python (tested with 2.7.1) and uses the standard distutils/setuptools setup so it can be installed using [pip](http://www.pip-installer.org/en/latest/index.html), easy_install, or setup.py. At the time of writing it requires a pre-release version of boto so I recommend installing in a [virtualenv](http://pypi.python.org/pypi/virtualenv) to avoid messing up anything else you have installed that uses boto:
+**Mac / Linux**: In a terminal run:
 
 ```sh
-virtualenv staticwebsyncenv
-source staticwebsyncenv/bin/activate
-pip install git+https://github.com/boto/boto.git@cd76c7e6d8c751e890e0cd44b47642c9e5d6cd8a # This is the revision of boto that was used to build the binaries so it is the most well-tested.
-pip install staticwebsync
+cd # changes to your home directory
+pyvenv staticwebsync # the name for a new directory where you'd like to install staticwebsync
+staticwebsync/bin/pip install staticwebsync # installs staticwebsync and its dependencies
+# (optional) put a link in your path so that you can run it just by typing sws:
+sudo ln -s staticwebsync/bin/sws /usr/local/bin/
 ```
+
+**Windows**: Unpack the [.zip file](https://github.com/downloads/staticwebsync/staticwebsync/staticwebsync-win32-1.0.0.zip) somewhere and put the .exe in your PATH if you want to. Strictly speaking, the "Microsoft.VC90.CRT" directory should be put in the same place as the .exe, but it's not necessary if the DLLs it contains are already installed on your system (which is likely, because they are included with many applications). The Windows version is tested on Windows 7 SP1 but should work on earlier versions too.
 
 ### <a name="quickstart"></a>Quick start
 
