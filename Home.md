@@ -83,7 +83,7 @@ and that will sync the contents of yourlocalfolder to S3 and CloudFront, automat
 * uploading your local files to the bucket and setting their security policy
 * setting the Internet media types (MIME types) of the uploaded files based on their filename extensions
 * skipping files that already exist in the bucket and haven't changed (by comparing the MD5 hashes of the local and remote files)
-* skipping local files and folders that begin with a dot, such as those used by version control systems like Git, Mercurial or Subversion
+* skipping local files and folders that begin with a dot, such as those used by version control systems like Git or Subversion
 * deleting files in the bucket that no longer exist locally
 * sending CloudFront cache invalidation messages for any changed files so that they are updated in the CDN servers as soon as possible
 
